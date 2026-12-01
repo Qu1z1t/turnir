@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="bg" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Участници — Благотворителен футболен турнир</title>
+  <meta name="description" content="Запознайте се с футболистите, които играят за каузата.">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta property="og:title" content="Участници — Благотворителен футболен турнир">
+  <meta property="og:description" content="Запознайте се с футболистите, които играят за каузата.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="has-hero">
+  <a class="skip-link" href="#main">Към съдържанието</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/ball.svg" alt="" width="44" height="44">
+        <span>Благотворителен футболен турнир</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Основна навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Начало</a></li>
+          <li><a class="nav__link" href="uchastnici.html" aria-current="page">Участници</a></li>
+          <li><a class="nav__link" href="organizaciya.html">За организацията</a></li>
+          <li class="nav__item--dropdown">
+            <button class="nav__link" type="button" aria-expanded="false" aria-controls="dd-contacts">Контакти <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="dropdown" id="dd-contacts">
+              <li><a href="kontakti.html#za-nas"><span class="dot"></span>За нас — 127 СУ</a></li>
+              <li><a href="kontakti.html#vaprosi"><span class="dot"></span>При въпроси</a></li>
+              <li><a href="kontakti.html#dobrovolec"><span class="dot"></span>Стани доброволец</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__ball" src="assets/img/ball.svg" alt="" aria-hidden="true">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Начало</a> / Участници</div>
+        <h1>Участници</h1>
+        <p>Запознай се с футболистите, които излизат на терена за каузата.</p>
+      </div>
+    </section>
+
+    <section class="section section--tight">
+      <div class="container">
+        <div class="filters" role="group" aria-label="Филтър по позиция">
+          <button class="chip" type="button" data-filter="all" aria-pressed="true">Всички</button>
+          <button class="chip" type="button" data-filter="vratar" aria-pressed="false">Вратари</button>
+          <button class="chip" type="button" data-filter="zashtitnik" aria-pressed="false">Защитници</button>
+          <button class="chip" type="button" data-filter="poluzashtitnik" aria-pressed="false">Полузащитници</button>
+          <button class="chip" type="button" data-filter="napadatel" aria-pressed="false">Нападатели</button>
+        </div>
+
+        <!--
+          УЧАСТНИЦИ: за нов играч копирайте един <article class="player"> блок.
+          data-position: vratar | zashtitnik | poluzashtitnik | napadatel
+          Снимка: сложете файла в assets/img/ (напр. ivan-ivanov.jpg) и сменете src.
+        -->
+        <div class="players" data-players>
+          <article class="player reveal" data-position="napadatel">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#9</span>
+            <span class="player__pos">Нападател</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>18 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="vratar">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#1</span>
+            <span class="player__pos">Вратар</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>18 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="zashtitnik">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#4</span>
+            <span class="player__pos">Защитник</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>17 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="zashtitnik">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#5</span>
+            <span class="player__pos">Защитник</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>18 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="poluzashtitnik">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#8</span>
+            <span class="player__pos">Полузащитник</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>18 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="poluzashtitnik">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#10</span>
+            <span class="player__pos">Полузащитник</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>17 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="napadatel">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#7</span>
+            <span class="player__pos">Нападател</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>18 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+          <article class="player reveal" data-position="napadatel">
+            <div class="player__photo"><img src="assets/img/player.svg" alt="Име Фамилия" loading="lazy" width="300" height="340"></div>
+            <span class="player__num">#11</span>
+            <span class="player__pos">Нападател</span>
+            <div class="player__body">
+              <h3 class="player__name">Име Фамилия</h3>
+              <ul class="player__meta"><li>17 г.</li><li>12„д“ клас</li></ul>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--tight" style="padding-bottom: clamp(4rem, 9vw, 7rem)">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>Искаш да играеш?</h2>
+            <p>Събери отбор или се включи сам. Има място за всеки.</p>
+          </div>
+          <a class="btn btn--lime" href="kontakti.html?tema=uchastnik#vaprosi">Кандидатствай <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/img/ball.svg" alt="" width="44" height="44">
+            <span>Благотворителен футболен турнир</span>
+          </a>
+          <p class="footer__about">Инициатива на учениците от 12„д“ клас на 127 СУ. Играем футбол, за да помогнем.</p>
+        </div>
+        <div>
+          <h4>Страници</h4>
+          <ul>
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="uchastnici.html">Участници</a></li>
+            <li><a href="organizaciya.html">За организацията</a></li>
+            <li><a href="kontakti.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Включи се</h4>
+          <ul>
+            <li><a href="kontakti.html#dobrovolec">Стани доброволец</a></li>
+            <li><a href="kontakti.html?tema=uchastnik#vaprosi">Кандидатствай за игра</a></li>
+            <li><a href="kontakti.html?tema=darenie#vaprosi">Направи дарение</a></li>
+            <li><a href="kontakti.html#vaprosi">При въпроси</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> 12„д“ клас, 127 СУ</span>
+        <span>Направено с ❤ и ⚽ от учениците</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <pattern id="s" width="120" height="120" patternUnits="userSpaceOnUse" patternTransform="rotate(-25)">
+      <rect width="60" height="120" fill="#fff" fill-opacity=".05"/>
+    </pattern>
+  </defs>
+  <rect width="800" height="500" fill="#0f5a3f"/>
+  <rect width="800" height="500" fill="url(#s)"/>
+  <g fill="none" stroke="#fff" stroke-opacity=".25" stroke-width="4">
+    <rect x="40" y="40" width="720" height="420"/>
+    <line x1="400" y1="40" x2="400" y2="460"/>
+    <circle cx="400" cy="250" r="70"/>
+  </g>
+  <g transform="translate(400 240)" fill="none" stroke="#c8f05a" stroke-width="8" stroke-linejoin="round">
+    <path d="M-60 -25h28l12 -18h40l12 18h28v70h-120z"/>
+    <circle r="22" cy="10"/>
+  </g>
+  <text x="400" y="330" text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="700" fill="#fff" fill-opacity=".85" letter-spacing="4">СНИМКА</text>
+</svg>

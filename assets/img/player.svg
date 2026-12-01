@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 400" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="g" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#13694a"/><stop offset="1" stop-color="#0b3d2e"/>
+    </linearGradient>
+    <pattern id="s" width="60" height="60" patternUnits="userSpaceOnUse" patternTransform="rotate(25)">
+      <rect width="30" height="60" fill="#fff" fill-opacity=".04"/>
+    </pattern>
+  </defs>
+  <rect width="300" height="400" fill="url(#g)"/>
+  <rect width="300" height="400" fill="url(#s)"/>
+  <circle cx="150" cy="160" r="52" fill="#c8f05a" fill-opacity=".9"/>
+  <path d="M50 400c0-80 45-130 100-130s100 50 100 130z" fill="#c8f05a" fill-opacity=".9"/>
+  <text x="150" y="372" text-anchor="middle" font-family="sans-serif" font-size="18" font-weight="700" fill="#0b3d2e" letter-spacing="3">СНИМКА</text>
+</svg>

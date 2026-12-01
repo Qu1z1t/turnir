@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="bg" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Благотворителен футболен турнир — 127 СУ</title>
+  <meta name="description" content="Ученици от 12„д“ клас на 127 СУ организират благотворителен футболен турнир. Играй, гледай или дари.">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta property="og:title" content="Благотворителен футболен турнир — 127 СУ">
+  <meta property="og:description" content="Ученици от 12„д“ клас на 127 СУ организират благотворителен футболен турнир. Играй, гледай или дари.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="has-hero">
+  <a class="skip-link" href="#main">Към съдържанието</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/ball.svg" alt="" width="44" height="44">
+        <span>Благотворителен футболен турнир</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Основна навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html" aria-current="page">Начало</a></li>
+          <li><a class="nav__link" href="uchastnici.html">Участници</a></li>
+          <li><a class="nav__link" href="organizaciya.html">За организацията</a></li>
+          <li class="nav__item--dropdown">
+            <button class="nav__link" type="button" aria-expanded="false" aria-controls="dd-contacts">Контакти <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="dropdown" id="dd-contacts">
+              <li><a href="kontakti.html#za-nas"><span class="dot"></span>За нас — 127 СУ</a></li>
+              <li><a href="kontakti.html#vaprosi"><span class="dot"></span>При въпроси</a></li>
+              <li><a href="kontakti.html#dobrovolec"><span class="dot"></span>Стани доброволец</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ===== HERO ===== -->
+    <section class="hero">
+      <svg class="hero__lines" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+        <line x1="420" y1="760" x2="900" y2="-60"/>
+        <line x1="620" y1="760" x2="1100" y2="-60"/>
+        <line x1="820" y1="760" x2="1300" y2="-60"/>
+        <line x1="1020" y1="760" x2="1500" y2="-60"/>
+      </svg>
+      <div class="hero__ball" aria-hidden="true"><img src="assets/img/ball.svg" alt=""></div>
+
+      <div class="container">
+        <div class="hero__content">
+          <span class="eyebrow"><span class="pulse"></span>127 СУ · 12„д“ клас · Благотворителна кауза</span>
+          <!-- МОТО: сменете с мотото на турнира -->
+          <h1>Всеки гол е <span class="hl">добро дело</span>.</h1>
+          <p class="hero__lead">Ученици от 12„д“ клас организират благотворителен футболен турнир. Играй, гледай или дари — всички приходи отиват за каузата.</p>
+          <div class="hero__actions">
+            <a class="btn btn--lime" href="kontakti.html#dobrovolec">Регистрация <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            <a class="btn btn--ghost" href="#rezultati">Виж резултати</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== КОГА И КЪДЕ ===== -->
+    <!-- Сменете датата тук И в data-countdown (формат: ГГГГ-ММ-ДДTЧЧ:ММ:СС+02:00; +02:00 зимно, +03:00 лятно часово време) -->
+    <div class="match-strip">
+      <div class="container">
+        <div class="match-strip__card reveal">
+          <div class="match-strip__item">
+            <div class="match-strip__label">Дата</div>
+            <div class="match-strip__value">Събота, 13 март 2027</div>
+          </div>
+          <div class="match-strip__item">
+            <div class="match-strip__label">Начален час</div>
+            <div class="match-strip__value">10:00 ч.</div>
+          </div>
+          <div class="match-strip__item">
+            <div class="match-strip__label">Място</div>
+            <div class="match-strip__value">127 СУ, София</div>
+          </div>
+          <div class="match-strip__item countdown" data-countdown="2027-03-13T10:00:00+02:00">
+            <div class="match-strip__label">До първия сигнал</div>
+            <div class="countdown__grid" aria-live="off">
+              <div><strong data-d>0</strong><small>дни</small></div>
+              <div><strong data-h>00</strong><small>часа</small></div>
+              <div><strong data-m>00</strong><small>мин</small></div>
+              <div><strong data-s>00</strong><small>сек</small></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- ===== КАУЗА ===== -->
+    <section class="section" id="kauza">
+      <div class="container cause">
+        <div class="cause__media reveal">
+          <!-- СНИМКА: временна снимка от Unsplash (Felipe Oliveira, https://unsplash.com/photos/a-soccer-team-huddles-together-on-a-green-field-Lwj0MkU40Hw).
+               Сменете със снимка, свързана с каузата. -->
+          <img src="assets/img/team-huddle.jpg" alt="Футболен отбор, прегърнат в кръг преди мач" loading="lazy" width="1600" height="1067">
+          <div class="cause__badge"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg><span>Всички приходи отиват за каузата</span></div>
+        </div>
+        <div class="reveal">
+          <span class="kicker">Кауза</span>
+          <!-- КАУЗА: впишете името и описанието на каузата -->
+          <h2>Играем за [име на каузата]</h2>
+          <p>Тук опишете накратко каузата: на кого помагаме, защо е важно за нас и за какво ще бъдат използвани събраните средства.</p>
+
+          <!-- СЪБРАНИ СРЕДСТВА: обновявайте data-raised (събрано) и data-goal (цел), в евро -->
+          <div class="progress" data-progress data-raised="1250" data-goal="5000">
+            <div class="progress__top">
+              <span class="progress__raised" data-raised-label>0 €</span>
+              <span class="progress__goal" data-goal-label></span>
+            </div>
+            <div class="progress__bar"><div class="progress__fill"></div></div>
+            <p class="progress__note" data-pct-label></p>
+          </div>
+
+          <ul class="checklist">
+            <li>Всеки билет, такса и дарение отиват директно за каузата</li>
+            <li>След турнира публикуваме отчет за събраните средства</li>
+            <li>Организирано изцяло от ученици, с подкрепата на учителите</li>
+          </ul>
+          <a class="btn btn--dark" href="kontakti.html?tema=darenie#vaprosi">Направи дарение <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== МОДЕЛ НА ПРИХОДИТЕ ===== -->
+    <section class="section section--dark" id="prihodi">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Модел на приходите</span>
+          <h2>Откъде идват средствата</h2>
+          <p>Просто и прозрачно: всичко, събрано около турнира, отива за каузата.</p>
+        </div>
+        <div class="revenue">
+          <article class="rev-card reveal">
+            <div class="rev-card__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a3 3 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a3 3 0 0 0 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/><path d="M13 5v2M13 11v2M13 17v2"/></svg></div>
+            <h3>Билети</h3>
+            <p>Зрителите влизат със символичен билет. Всеки, който дойде да подкрепи отборите, помага.</p>
+          </article>
+          <article class="rev-card reveal">
+            <div class="rev-card__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg></div>
+            <h3>Такса за участие</h3>
+            <p>Отборите внасят малка такса при регистрация, която също отива за каузата.</p>
+          </article>
+          <article class="rev-card reveal">
+            <div class="rev-card__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="8" width="18" height="4" rx="1"/><path d="M12 8v13M19 12v7a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2v-7"/><path d="M7.5 8a2.5 2.5 0 0 1 0-5C10 3 12 8 12 8s2-5 4.5-5a2.5 2.5 0 0 1 0 5"/></svg></div>
+            <h3>Дарения</h3>
+            <p>Родители, учители, приятели и местни фирми могат да дарят всяка сума.</p>
+          </article>
+          <div class="revenue__arrow" aria-hidden="true"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></div>
+          <div class="rev-target reveal">
+            <div class="rev-target__big">100%</div>
+            <p>за каузата. Без скрити разходи, с публичен отчет след турнира.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== РЕЗУЛТАТИ ===== -->
+    <!-- РЕЗУЛТАТИ: данните по-долу са примерни. Обновявайте след всеки мач. -->
+    <section class="section" id="rezultati">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="kicker">Резултати</span>
+          <h2>Мачове и класиране</h2>
+          <p>Резултатите се обновяват след всеки мач.</p>
+        </div>
+
+        <div class="results">
+          <div class="reveal">
+            <div class="tabs" role="tablist" aria-label="Етапи на турнира">
+              <button role="tab" id="tab-groups" aria-selected="true" aria-controls="panel-groups">Групова фаза</button>
+              <button role="tab" id="tab-finals" aria-selected="false" aria-controls="panel-finals" tabindex="-1">Финали</button>
+            </div>
+
+            <div role="tabpanel" id="panel-groups" aria-labelledby="tab-groups">
+              <ul class="matches">
+                <li class="match">
+                  <span class="match__team winner">12„д“</span>
+                  <span class="match__score">3 : 1</span>
+                  <span class="match__team match__team--away">11„б“</span>
+                </li>
+                <li class="match">
+                  <span class="match__team">12„а“</span>
+                  <span class="match__score">2 : 2</span>
+                  <span class="match__team match__team--away">10„в“</span>
+                </li>
+                <li class="match">
+                  <span class="match__team">11„а“</span>
+                  <span class="match__score">0 : 1</span>
+                  <span class="match__team match__team--away winner">Учители</span>
+                </li>
+                <li class="match">
+                  <span class="match__team">12„д“</span>
+                  <span class="match__score match__score--upcoming">11:30 ч.</span>
+                  <span class="match__team match__team--away">12„а“</span>
+                </li>
+              </ul>
+            </div>
+
+            <div role="tabpanel" id="panel-finals" aria-labelledby="tab-finals" hidden>
+              <ul class="matches">
+                <li class="match">
+                  <span class="match__team">Победител А</span>
+                  <span class="match__score match__score--upcoming">14:00 ч.</span>
+                  <span class="match__team match__team--away">Втори Б</span>
+                  <span class="match__meta">Полуфинал 1</span>
+                </li>
+                <li class="match">
+                  <span class="match__team">Победител Б</span>
+                  <span class="match__score match__score--upcoming">14:45 ч.</span>
+                  <span class="match__team match__team--away">Втори А</span>
+                  <span class="match__meta">Полуфинал 2</span>
+                </li>
+                <li class="match">
+                  <span class="match__team">—</span>
+                  <span class="match__score match__score--upcoming">16:00 ч.</span>
+                  <span class="match__team match__team--away">—</span>
+                  <span class="match__meta">Финал</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="table-card reveal">
+            <h3>Класиране</h3>
+            <table class="standings">
+              <thead>
+                <tr><th>#</th><th>Отбор</th><th>М</th><th>ГР</th><th>Т</th></tr>
+              </thead>
+              <tbody>
+                <tr><td><span class="pos">1</span></td><td>12„д“</td><td>1</td><td>+2</td><td class="pts">3</td></tr>
+                <tr><td><span class="pos">2</span></td><td>Учители</td><td>1</td><td>+1</td><td class="pts">3</td></tr>
+                <tr><td><span class="pos">3</span></td><td>12„а“</td><td>1</td><td>0</td><td class="pts">1</td></tr>
+                <tr><td><span class="pos">4</span></td><td>10„в“</td><td>1</td><td>0</td><td class="pts">1</td></tr>
+                <tr><td><span class="pos">5</span></td><td>11„а“</td><td>1</td><td>−1</td><td class="pts">0</td></tr>
+                <tr><td><span class="pos">6</span></td><td>11„б“</td><td>1</td><td>−2</td><td class="pts">0</td></tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПОКАНА ===== -->
+    <section class="section section--tight" style="padding-bottom: clamp(4rem, 9vw, 7rem)">
+      <div class="container">
+        <div class="cta reveal">
+          <div>
+            <h2>Стани част от турнира</h2>
+            <p>Играй, подкрепи от трибуните или дари. Всяка помощ има значение.</p>
+          </div>
+          <a class="btn btn--lime" href="kontakti.html#dobrovolec">Включи се <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/img/ball.svg" alt="" width="44" height="44">
+            <span>Благотворителен футболен турнир</span>
+          </a>
+          <p class="footer__about">Инициатива на учениците от 12„д“ клас на 127 СУ. Играем футбол, за да помогнем.</p>
+        </div>
+        <div>
+          <h4>Страници</h4>
+          <ul>
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="uchastnici.html">Участници</a></li>
+            <li><a href="organizaciya.html">За организацията</a></li>
+            <li><a href="kontakti.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Включи се</h4>
+          <ul>
+            <li><a href="kontakti.html#dobrovolec">Стани доброволец</a></li>
+            <li><a href="kontakti.html?tema=uchastnik#vaprosi">Кандидатствай за игра</a></li>
+            <li><a href="kontakti.html?tema=darenie#vaprosi">Направи дарение</a></li>
+            <li><a href="kontakti.html#vaprosi">При въпроси</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> 12„д“ клас, 127 СУ</span>
+        <span>Направено с ❤ и ⚽ от учениците</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

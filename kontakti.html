@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="bg" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Контакти — Благотворителен футболен турнир</title>
+  <meta name="description" content="За нас, въпроси и как да станеш доброволец, да купиш билет или да дариш.">
+  <meta name="theme-color" content="#0b3d2e">
+  <meta property="og:title" content="Контакти — Благотворителен футболен турнир">
+  <meta property="og:description" content="За нас, въпроси и как да станеш доброволец, да купиш билет или да дариш.">
+  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&amp;family=Unbounded:wght@500;600;700;800&amp;display=swap">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <script src="assets/js/main.js" defer></script>
+</head>
+<body class="has-hero">
+  <a class="skip-link" href="#main">Към съдържанието</a>
+
+  <header class="site-header">
+    <div class="container">
+      <a class="brand" href="index.html">
+        <img src="assets/img/ball.svg" alt="" width="44" height="44">
+        <span>Благотворителен футболен турнир</span>
+      </a>
+      <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="nav" aria-label="Меню"><span></span></button>
+      <nav class="nav" id="nav" aria-label="Основна навигация">
+        <ul class="nav__list">
+          <li><a class="nav__link" href="index.html">Начало</a></li>
+          <li><a class="nav__link" href="uchastnici.html">Участници</a></li>
+          <li><a class="nav__link" href="organizaciya.html">За организацията</a></li>
+          <li class="nav__item--dropdown">
+            <button class="nav__link is-current" type="button" aria-expanded="false" aria-controls="dd-contacts">Контакти <svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button>
+            <ul class="dropdown" id="dd-contacts">
+              <li><a href="kontakti.html#za-nas"><span class="dot"></span>За нас — 127 СУ</a></li>
+              <li><a href="kontakti.html#vaprosi"><span class="dot"></span>При въпроси</a></li>
+              <li><a href="kontakti.html#dobrovolec"><span class="dot"></span>Стани доброволец</a></li>
+            </ul>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero">
+      <img class="page-hero__ball" src="assets/img/ball.svg" alt="" aria-hidden="true">
+      <div class="container">
+        <div class="breadcrumbs"><a href="index.html">Начало</a> / Контакти</div>
+        <h1>Контакти</h1>
+        <p>Имаш въпрос или искаш да помогнеш? На правилното място си.</p>
+      </div>
+    </section>
+
+    <nav class="subnav" aria-label="Секции на страницата">
+      <div class="container">
+        <ul>
+          <li><a href="#za-nas">За нас — 127 СУ</a></li>
+          <li><a href="#vaprosi">При въпроси</a></li>
+          <li><a href="#dobrovolec">Стани доброволец</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <!-- ===== ЗА НАС ===== -->
+    <section class="section" id="za-nas">
+      <div class="container">
+        <div class="about-card reveal">
+          <div class="about-card__img">
+            <!-- СНИМКА: сменете със снимка на класа -->
+            <img src="assets/img/photo.svg" alt="Снимка на 12„д“ клас" loading="lazy" width="800" height="600">
+          </div>
+          <div class="about-card__body">
+            <span class="kicker">За нас</span>
+            <div class="class-badge">12„д“ <small>клас · 127 СУ</small></div>
+            <p>Ние сме учениците от 12„д“ клас на 127 СУ. Обичаме футбола и искаме последната ни година в училище да остави нещо добро след себе си.</p>
+            <p>Турнирът е изцяло наша инициатива, от идеята до организацията на всеки мач.</p>
+            <!-- АВТОРИ: впишете имената на хората, направили сайта -->
+            <p class="credits">Сайтът е направен от: <strong>[имена]</strong></p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ПРИ ВЪПРОСИ ===== -->
+    <section class="section section--white" id="vaprosi">
+      <div class="container contact">
+        <div class="contact__aside reveal">
+          <span class="kicker">При въпроси</span>
+          <h2>Пиши ни</h2>
+          <p>Попълни формата и ще ти отговорим възможно най-скоро. Можеш и директно на имейл.</p>
+          <ul class="info-list">
+            <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m22 7-10 6L2 7"/></svg></span><a data-email href="mailto:klas12@example.com">klas12@example.com</a></li>
+            <li><span class="ico"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg></span><span>127 СУ „Иван Денкоглу“, София</span></li>
+          </ul>
+        </div>
+
+        <form class="form-card reveal" data-contact-form novalidate>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Име</label>
+              <input id="f-name" name="name" type="text" autocomplete="name" required>
+            </div>
+            <div class="field">
+              <label for="f-email">Имейл</label>
+              <input id="f-email" name="email" type="email" autocomplete="email" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-topic">Тема</label>
+            <select id="f-topic" name="topic">
+              <option value="vapros">Общ въпрос</option>
+              <option value="uchastnik">Искам да играя (участник)</option>
+              <option value="bilet">Билети</option>
+              <option value="darenie">Дарение</option>
+              <option value="dobrovolec">Искам да помагам като доброволец</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="f-message">Съобщение</label>
+            <textarea id="f-message" name="message" required></textarea>
+          </div>
+          <button class="btn btn--dark btn--block" type="submit">Изпрати <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="m22 2-7 20-4-9-9-4Z"/><path d="M22 2 11 13"/></svg></button>
+          <p class="form-status" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <!-- ===== СТАНИ ДОБРОВОЛЕЦ ===== -->
+    <section class="section" id="dobrovolec">
+      <div class="container">
+        <div class="section-head section-head--center reveal">
+          <span class="kicker">Стани доброволец</span>
+          <h2>Избери как да помогнеш</h2>
+          <p>Като играч на терена, като фен на трибуните или с дарение — всяка помощ има значение.</p>
+        </div>
+        <div class="ways">
+          <article class="way reveal">
+            <div class="way__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M20.38 3.46 16 2a4 4 0 0 1-8 0L3.62 3.46a2 2 0 0 0-1.34 2.23l.58 3.47a1 1 0 0 0 .99.84H6v10c0 1.1.9 2 2 2h8a2 2 0 0 0 2-2V10h2.15a1 1 0 0 0 .99-.84l.58-3.47a2 2 0 0 0-1.34-2.23z"/></svg></div>
+            <span class="way__tag">Играй</span>
+            <h3>Участник (футболист)</h3>
+            <p>Събери отбор или се включи сам. Кандидатствай и ще се свържем с теб с подробности за графика.</p>
+            <a class="btn btn--dark" href="#vaprosi" data-topic="uchastnik">Кандидатствай <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+          <article class="way way--featured reveal">
+            <div class="way__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 9a3 3 0 0 0 0 6v3a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-3a3 3 0 0 0 0-6V6a1 1 0 0 0-1-1H4a1 1 0 0 0-1 1z"/><path d="M13 5v2M13 11v2M13 17v2"/></svg></div>
+            <span class="way__tag">Гледай</span>
+            <h3>Закупи билет (зрител)</h3>
+            <p>Ела да подкрепиш отборите от трибуните. Приходите от билетите отиват изцяло за каузата.</p>
+            <button class="btn btn--lime" type="button" data-open-dialog="tickets">Информация <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+          </article>
+          <article class="way way--coral reveal">
+            <div class="way__icon"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M19 14c1.49-1.46 3-3.21 3-5.5A5.5 5.5 0 0 0 16.5 3c-1.76 0-3 .5-4.5 2-1.5-1.5-2.74-2-4.5-2A5.5 5.5 0 0 0 2 8.5c0 2.3 1.5 4.05 3 5.5l7 7Z"/></svg></div>
+            <span class="way__tag">Подкрепи</span>
+            <h3>Дарение</h3>
+            <p>Не можеш да дойдеш? Пак можеш да помогнеш. Пиши ни и ще ти кажем как да дариш.</p>
+            <a class="btn btn--dark" href="#vaprosi" data-topic="darenie">Свържи се с нас <svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== ИНФОРМАЦИЯ ЗА БИЛЕТИ (изскачащ прозорец) ===== -->
+    <!-- БИЛЕТИ: впишете цена и начин на закупуване -->
+    <dialog id="tickets" aria-labelledby="tickets-title">
+      <div class="dialog__head">
+        <h2 id="tickets-title">Билети за зрители</h2>
+        <button class="dialog__close" type="button" data-close-dialog aria-label="Затвори">×</button>
+      </div>
+      <div class="dialog__body">
+        <div class="ticket-price"><strong>[X] €</strong><span>на човек</span></div>
+        <ul class="checklist">
+          <li>На входа на училището в деня на турнира</li>
+          <li>Предварително от учениците на 12„д“ клас</li>
+          <li>Целият приход от билетите отива за каузата</li>
+        </ul>
+        <a class="btn btn--dark" href="#vaprosi" data-topic="bilet" data-close-dialog>Имам въпрос за билетите</a>
+      </div>
+    </dialog>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div>
+          <a class="brand" href="index.html">
+            <img src="assets/img/ball.svg" alt="" width="44" height="44">
+            <span>Благотворителен футболен турнир</span>
+          </a>
+          <p class="footer__about">Инициатива на учениците от 12„д“ клас на 127 СУ. Играем футбол, за да помогнем.</p>
+        </div>
+        <div>
+          <h4>Страници</h4>
+          <ul>
+            <li><a href="index.html">Начало</a></li>
+            <li><a href="uchastnici.html">Участници</a></li>
+            <li><a href="organizaciya.html">За организацията</a></li>
+            <li><a href="kontakti.html">Контакти</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Включи се</h4>
+          <ul>
+            <li><a href="kontakti.html#dobrovolec">Стани доброволец</a></li>
+            <li><a href="kontakti.html?tema=uchastnik#vaprosi">Кандидатствай за игра</a></li>
+            <li><a href="kontakti.html?tema=darenie#vaprosi">Направи дарение</a></li>
+            <li><a href="kontakti.html#vaprosi">При въпроси</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <span>© <span data-year>2026</span> 12„д“ клас, 127 СУ</span>
+        <span>Направено с ❤ и ⚽ от учениците</span>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
